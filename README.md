@@ -2,6 +2,10 @@
 
 # Laravel Go CCPA Vendors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-vendors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-vendors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-vendors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-vendors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-ccpa-vendors?style=flat-square)](LICENSE.md)
+
 CCPA/CPRA vendor register for [Laravel for Go](https://go.laravel.com): the service providers, contractors and third parties you disclose personal information to, the contract terms each role requires (Cal. Civ. Code §1798.100(d); CCPA Regulations §§7050, 7051 and 7053), periodic reviews and offboarding. `Issues` tells what each vendor still owes.
 
 Go port of [jeffersongoncalves/laravel-ccpa-vendors](https://github.com/jeffersongoncalves/laravel-ccpa-vendors).
